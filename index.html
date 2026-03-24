@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Tournament</title>
+    <link rel="stylesheet" href="this-or-that/style.css">
+</head>
+<body>
+    
+    <div id="tournament">
+        <div id="image1-container" class="image-container">
+            <img id="image1" src="" alt="Option 1">
+            <div class="button-wrapper"><button id="choose1">Choose</button></div>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center;">
+            <div id="vs">VS</div>
+            <button id="chooseNone" style="margin-top: 16px;">None</button>
+            <button id="chooseBoth" style="margin-top: 8px;">Both</button>
+        </div>
+        <div id="image2-container" class="image-container">
+            <img id="image2" src="" alt="Option 2">
+            <div class="button-wrapper"><button id="choose2">Choose</button></div>
+        </div>
+    </div>
+    <div id="results" style="display:none;"></div>
+    <script src="this-or-that/script.js"></script>
+</body>
+</html>
